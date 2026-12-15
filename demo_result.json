@@ -1,0 +1,31 @@
+{
+  "contract": "0x984b0b6db2b6e6c8e32001cd8fB21ed5703aAfb8",
+  "txs": [
+    "0x2bf50df7f5e4a381c53964eadcaf8f8c50594e5637ef99091c665902f3e0356f",
+    "0x44fd1f85c00a36066b4dbba99928e3efb5e5b87de4e404c0cb02da1cae64482c",
+    "0x7f4e3a62cc3f7b93c4def21fc686779525bd3a55976ef0c91f2c89b8950d9052",
+    "0xf661d18a1a01607ac70b18902aeca356fea8599b63fe0b83640c28edd8772686"
+  ],
+  "reports": [
+    {
+      "status": "triaged",
+      "verdict": "VALID",
+      "severity": "HIGH",
+      "payout": "35000",
+      "max_bounty": "100000",
+      "reasoning": "Classic ERC-4626 first-depositor share inflation vulnerability allowing an attacker to steal subsequent user deposits through rounding manipulation, backed by a working proof of concept."
+    },
+    {
+      "status": "triaged",
+      "verdict": "INVALID",
+      "severity": "NONE",
+      "payout": "0",
+      "max_bounty": "100000",
+      "reasoning": "Report is out of scope per program rules, describes known/intended oracle behavior, and provides no concrete reproduction or exploitable impact."
+    }
+  ],
+  "stats": {
+    "reports": 2,
+    "triaged": 2
+  }
+}
